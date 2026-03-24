@@ -1,0 +1,55 @@
+.details-container {
+  margin: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.titulo-sessao {
+  color: black;
+  margin-top: 50px;
+  margin-bottom: 20px;
+}
+
+.details-card {
+  border: 2px solid black;
+  border-radius: 15px;
+  box-shadow: 5px 5px 3px 2px #875e12;
+  padding: 20px;
+  width: 100%;
+  max-width: 500px;
+  background-color: #f0ce8e;
+}
+
+.details-header {
+  display: flex;
+  align-items: center;
+  border-bottom: 2px solid black;
+  padding-bottom: 15px;
+  margin-bottom: 15px;
+}
+
+.details-title {
+  margin-left: 20px;
+}
+
+.details-title h3 {
+  margin: 0 0 5px 0;
+  font-size: 1.5em;
+}
+
+.details-section {
+  margin-bottom: 20px;
+}
+
+.details-section h4 {
+  color: black;
+  border-bottom: 1px solid black;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
+
+.details-section p {
+  margin: 8px 0;
+  color: black;
+}
